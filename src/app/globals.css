@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-fire: #FF5A1F;
+  --color-fire-light: #FF8A5C;
+  --color-fire-dark: #D4410F;
+  --color-charcoal: #1A1A2E;
+  --color-night: #16213E;
+  --color-steel: #0F3460;
+  --color-cream: #FFF8F0;
+  --color-smoke: #2C2C3E;
+  --color-gold: #FFB347;
+  --color-mint: #00D9A5;
+  --font-sans: var(--font-dm-sans);
+}
+
+body {
+  background: var(--color-cream);
+  font-family: var(--font-sans);
+}
